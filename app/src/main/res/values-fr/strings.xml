@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Appuie sur le bouton « Ignorer » et ferme les bannières publicitaires dans YouTube et YouTube Music. Seules ces deux applications sont lues et rien ne quitte votre téléphone.</string>
+    <string name="service_on">Service activé</string>
+    <string name="service_off">Service désactivé</string>
+    <string name="service_off_help">Ouvrez les réglages d\'accessibilité, choisissez YtAdsSkipper, puis activez-le.</string>
+    <string name="open_settings">Ouvrir les réglages d\'accessibilité</string>
+    <string name="restricted_help">Si Android bloque le réglage : ouvrez la fiche de l\'application, puis ⋮ et « Autoriser les paramètres restreints ».</string>
+    <string name="open_app_info">Ouvrir la fiche de l\'application</string>
+    <string name="skip_ads">Ignorer les pubs vidéo</string>
+    <string name="close_banners">Fermer les bannières</string>
+    <string name="skipped_count">Pubs ignorées : %1$d</string>
+    <string name="closed_count">Bannières fermées : %1$d</string>
+</resources>
